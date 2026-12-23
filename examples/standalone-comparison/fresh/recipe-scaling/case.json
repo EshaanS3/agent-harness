@@ -1,0 +1,5 @@
+{
+  "category": "feature",
+  "target": "recipe.py",
+  "objective": "Scale a shopping list to a new serving count using exact amounts."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "python-dedup-001",
+  "category": "bug_fix",
+  "fixture": "jobs",
+  "fixture_sha256": "fca85bd7bb357d9ba4c895373dd3d490591ea15b9fa696f4030ed6324dfd3a86",
+  "prompt": "Fix dedup.earliest(rows). Accept a single-pass iterable of dicts with case-sensitive string id and an offset-aware ISO 8601 timestamp at (including Z). Return a list of shallow copies of the full winning rows in first-seen ID order. Choose the earliest absolute instant per ID, keeping the first on ties. Keep input intact. Empty input gives [].",
+  "allowed_paths": [
+    "dedup.py"
+  ],
+  "grader": "dedup",
+  "grader_sha256": "a656a2232867f702c2e1d4cabf52e19d7e05d570a34c0377bba0457a8078a44d",
+  "solution_sha256": "aa8fab1c28b7db77804b557fb2ec576c1d6bd5aeca58ae756df5d4a6effe7295",
+  "execution_timeout_seconds": 300,
+  "verification_timeout_seconds": 10
+}

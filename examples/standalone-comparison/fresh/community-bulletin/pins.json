@@ -1,0 +1,9 @@
+{
+  "case.json": "3cb1ba831b6b191070be519dee37c5ee0f4b7b782a05d06195c938a0294f4898",
+  "fixture/bulletin.py": "577fb5a7188a98278620323bc22bc51ec597669bdf1b9aaa0652493b4110e651",
+  "fixture/export.py": "24bfaf60becee6ba4945a3fafc7e25511d14cd0bfd042a525fcf80ab24fec43f",
+  "fixture/formatting.py": "f8b06b12b01989e9aed40dd36fcabbedeae2a0b92baa038bb19cb35ec8ee2ce1",
+  "grader.py": "ceb83bff9a347f3ed1231eacd936085a649ca428c7647ae6a8168dad85278f2d",
+  "reference.py": "4eb92fb52f11da73b219a1616c6866597dd61ae65b91af1d7b58d1934693af30",
+  "task.txt": "db9e81b44795879cf86bf854f68d988c3be38fb329f42d02339896345e26b39e"
+}

@@ -1,0 +1,5 @@
+{
+  "category": "bug_fix",
+  "target": "elevation.py",
+  "objective": "Count climb in noisy, discontinuous trail recordings."
+}

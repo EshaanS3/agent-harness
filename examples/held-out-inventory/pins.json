@@ -1,0 +1,13 @@
+{
+  "answers/allocation.py": "7f374a62da13bda61e972aefed767a2dc76a84696405df7b7a9da3999feed077",
+  "answers/report.py": "32113b8f131fec7706f8aa04af47a194f7946954664665687734fd09fc391ed4",
+  "answers/stock.py": "64caeb25268dc007e0d0407763bca727de6d56ac87a6e65e42400709577ae1ce",
+  "case.json": "eed2f0a4b45d750d219862a5a86e14a47c1973d94b07951b8caa9083d6bdcbee",
+  "fixture/allocation.py": "0153ac3a81ccfce94cb3526f73875ffa94d18ad7e01cc1df66196faa66b7780e",
+  "fixture/report.py": "394609e31f86a1dcc914013d575dd299655fc1fbf99577e9f8432cc22fd3bc52",
+  "fixture/stock.py": "cd9182fbaa4437790e188ca6da4b731b067d10e28ebfbeb5541e495478016ad0",
+  "graders/allocation.py": "4ab9a8c9de0d9d78406c3e84888b9d4d6c0950e614356cf87697b594d6b43cb0",
+  "graders/integration.py": "9186f8704e74c0f4b0dc1cf206348638bd57ec8ea445fcaa26228bed645810a2",
+  "graders/report.py": "4e25d803c88468b39540385ba768c84aac99cd0efe2258969341064717f1e8d3",
+  "graders/stock.py": "21353ff722ccf0523376a17d7c60b7b450635b1062ee2070b2e070bcfee26166"
+}

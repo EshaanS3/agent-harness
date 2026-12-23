@@ -1,0 +1,15 @@
+{
+  "id": "python-summary-001",
+  "category": "feature",
+  "fixture": "jobs",
+  "fixture_sha256": "fca85bd7bb357d9ba4c895373dd3d490591ea15b9fa696f4030ed6324dfd3a86",
+  "prompt": "Implement summary.summarize(rows, *, statuses=None) without mutating rows. Both inputs can be one-pass iterables. Include all statuses for None, otherwise only exact matches in statuses (empty selects none). Each dict has status, optional string or null team, and optional nonnegative integer minutes (default 0). Group by stripped, casefolded team, treating missing, null or blank as 'unassigned'. Return a list of (team, job_count, total_minutes) tuples sorted by descending total_minutes then ascending team. Omit empty groups.",
+  "allowed_paths": [
+    "summary.py"
+  ],
+  "grader": "summary",
+  "grader_sha256": "4ae7bd49178f136c2edcbd80cb4413a45594530d733e3572e7d3e214edf48795",
+  "solution_sha256": "4a21c4cc8e770e07bcbbf8557b49336a6ae74f295b415cda4acc03605b34e171",
+  "execution_timeout_seconds": 300,
+  "verification_timeout_seconds": 10
+}

@@ -1,0 +1,15 @@
+{
+  "id": "python-board-001",
+  "category": "integration",
+  "fixture": "jobs",
+  "fixture_sha256": "fca85bd7bb357d9ba4c895373dd3d490591ea15b9fa696f4030ed6324dfd3a86",
+  "prompt": "Repair board.open_jobs(events) for the storage integration. Call storage.read_log exactly once, even on empty input. Consume its one-pass stream in arrival order. For each key the greatest numeric rev wins, with later arrivals winning ties. Null data deletes that job, other data has a status field. Return a sorted list of unique keys whose winning status is exactly 'open'. Keep storage unchanged.",
+  "allowed_paths": [
+    "board.py"
+  ],
+  "grader": "board",
+  "grader_sha256": "f7836462d2dfb206aa1255f6683cfb9cd6140037026c8c01067ddaecb4bc7c42",
+  "solution_sha256": "3aee0d37ba6fc686ba2a84e5622787f719b6fe303c7df542b061984b277619d6",
+  "execution_timeout_seconds": 300,
+  "verification_timeout_seconds": 10
+}

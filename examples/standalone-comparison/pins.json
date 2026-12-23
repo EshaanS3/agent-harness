@@ -1,0 +1,7 @@
+{
+  "fixture/availability.py": "8e514a4d7d70232866f995a6ba2570fa94d53979d1d44fad61177bfe15f121f3",
+  "fixture/desk.py": "3706e9a1df760df0332ae015aa1ce45daeb3feefa33c751031086435acff4602",
+  "grader.py": "ed26135cc450cb9596c7d16ecf20914354c8846d3b9abd842d6e9ae161072f8d",
+  "reference.py": "8a2141cf026ffe62d4f706ea48c447c6f4590040c4ec1daf209fb3b2f55596dd",
+  "task.txt": "76478ebaa6cb050ebcdc18dea708fda4eb878089fe1864e69f5379b664640e13"
+}

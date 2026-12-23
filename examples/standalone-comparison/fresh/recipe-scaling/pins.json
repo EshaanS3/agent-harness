@@ -1,0 +1,8 @@
+{
+  "case.json": "e2bf3395c14ee5b70e94ca596b1b58fd8cdb76e38f9bbea6c4fce1b176c846cf",
+  "fixture/recipe.py": "a1f960f95156ad5eb78ba3b9bfdeb4dd046fe57357e25aff20129e57fc5cc526",
+  "fixture/shopping.py": "19448c00fbe697894bb3c45b60910f7ea9cbfc873c064bf7a917ae695fab4cd0",
+  "grader.py": "f87d70e81b0299a62132563a51bc581a69c81948a969dfdc7c4eb32b6aa79609",
+  "reference.py": "da8070873dfbb30fbfefc87ccb2085cab7086f46e9bc8e08e14f1c1941327f76",
+  "task.txt": "0164ba73f6edc6764ecef6f4c231152724e62970f87152067f669f22dea47bd5"
+}

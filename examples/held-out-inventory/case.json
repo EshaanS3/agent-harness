@@ -1,0 +1,33 @@
+{
+  "objective": "Build a deterministic inventory report from stock-count lines and fulfillment requests.",
+  "tasks": [
+    {
+      "id": "parse-stock",
+      "task": {
+        "category": "validation",
+        "prompt": "Fix stock.parse_stock(lines). Read a single-pass iterable of strings with one SKU,count record per line. Strip outer whitespace from each field. Skip blank lines and lines whose first non-whitespace character is #. A SKU is a nonempty string of ASCII letters, digits or hyphens. Counts are nonempty strings of ASCII digits, including zero and leading zeros. Reject any other record with ValueError whose message starts with 'line N', where N is its one-based input line number including skipped lines. Return a dict with uppercased SKU keys, summing counts of duplicate normalized SKUs.",
+        "allowed_paths": ["stock.py"]
+      }
+    },
+    {
+      "id": "allocate-stock",
+      "task": {
+        "category": "feature",
+        "prompt": "Implement allocation.allocate(stock, requests). Stock is a dict of SKU to available nonnegative integer counts. Requests is a one-pass iterable of (sku, units) pairs with string SKUs. Reject invalid units, including bool, non-int values and values less than one, by raising ValueError. Consider requests in input order. Accept a request only if its exact SKU exists and the full requested quantity is available. Subtract the units only on acceptance. Return (remaining, decisions), with a fresh dict including zero counts and a list of bool results in request order. Never mutate the caller's stock.",
+        "allowed_paths": ["allocation.py"]
+      }
+    },
+    {
+      "id": "build-report",
+      "depends_on": ["parse-stock", "allocate-stock"],
+      "task": {
+        "category": "integration",
+        "prompt": "Implement report.build_report(lines, requests) using stock.parse_stock and allocation.allocate. The inputs may each be single-pass iterables. Return a dict containing remaining as a list of (SKU, count) tuples in ascending SKU order including zero counts, accepted_units as the sum of units in accepted requests, and rejected_requests as the number of rejected requests. Let validation errors from the two modules propagate.",
+        "allowed_paths": ["report.py"]
+      }
+    }
+  ],
+  "integration": {
+    "criteria": "The three modules compose on mixed records and requests, preserve remaining quantities, and propagate upstream validation errors."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "python-inbox-001",
+  "category": "validation",
+  "fixture": "jobs",
+  "fixture_sha256": "fca85bd7bb357d9ba4c895373dd3d490591ea15b9fa696f4030ed6324dfd3a86",
+  "prompt": "Implement inbox.decode(lines) for a one-pass stream of JSON strings. Return (accepted, rejected), both lists. Skip blank lines but count them for 1-based line numbers. Each nonblank line must parse to an object with a nonblank string id and nonnegative integer minutes (no booleans, floats or conversions). Keep valid records in arrival order including duplicates, with just the trimmed id and minutes keys. Append each bad line number to rejected, including malformed JSON, and continue.",
+  "allowed_paths": [
+    "inbox.py"
+  ],
+  "grader": "inbox",
+  "grader_sha256": "495176214987d2589a23c0a66e96a6fc591da292224fa641b198123e35fd99a6",
+  "solution_sha256": "71c175472117de850eb4d6fd728226e254bb1be4dd470981f865bea507fea352",
+  "execution_timeout_seconds": 300,
+  "verification_timeout_seconds": 10
+}

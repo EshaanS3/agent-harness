@@ -1,0 +1,15 @@
+{
+  "id": "python-priority-001",
+  "category": "refactor",
+  "fixture": "jobs",
+  "fixture_sha256": "fca85bd7bb357d9ba4c895373dd3d490591ea15b9fa696f4030ed6324dfd3a86",
+  "prompt": "Refactor priority.py without changing either public function. Extract one top-level function priority_key(row) for the whole shared ordering rule. Pass it directly as key=priority_key to sorted in ordered and min in next_job. Retain urgent-first, missing/null due dates last within urgency, then ascending date and ID, stable ties, empty inputs and one-pass iterables. Do not sort to compute the minimum.",
+  "allowed_paths": [
+    "priority.py"
+  ],
+  "grader": "priority",
+  "grader_sha256": "0ca99afb7b9d4f23e83b659c4490cedd2ae6a1b3e0da27feb5e1dbfe34e4f97e",
+  "solution_sha256": "01c69b2c7593d70b848cbb0bab266e8d8e622e27cb573e08ffa8759696f841dd",
+  "execution_timeout_seconds": 300,
+  "verification_timeout_seconds": 10
+}

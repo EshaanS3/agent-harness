@@ -1,0 +1,6 @@
+{
+  "fake": {"provider": "fake", "scenario": "reference"},
+  "fake-broken": {"provider": "fake", "scenario": "unchanged"},
+  "baseline": {"provider": "codex"},
+  "economy": {"provider": "codex", "reasoning_effort": "low"}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "python-retry-001",
+  "category": "component",
+  "fixture": "jobs",
+  "fixture_sha256": "fca85bd7bb357d9ba4c895373dd3d490591ea15b9fa696f4030ed6324dfd3a86",
+  "prompt": "Implement retry.schedule(delays, *, start, deadline, cap) as a lazy iterator. The options start, deadline, and cap and each delay must be nonnegative ints excluding bool. Raise ValueError for an invalid option either when schedule is called or on the first advance of the returned iterator, even when delays is empty. Raise ValueError for an invalid delay when iteration reaches it. Starting at start, add min(delay, cap) to the previous time for each delay. Yield each result up to and including deadline, keeping repeats. Stop immediately on the first result past deadline without reading any further. Example: start=1, deadline=5, cap=3, delays=[7,1,0,1] yields 4,5,5.",
+  "allowed_paths": [
+    "retry.py"
+  ],
+  "grader": "retry",
+  "grader_sha256": "bee230eb03bccc84c19f59ddc4eb9dc452322d48875adce1fa8b1d5b270bb20d",
+  "solution_sha256": "bcf506f7c5277ff1cb58aa6d13fb5dff94a9f7e71b80732e41f9e4bf11fd2b46",
+  "execution_timeout_seconds": 300,
+  "verification_timeout_seconds": 10
+}
